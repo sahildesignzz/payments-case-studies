@@ -1,4 +1,5 @@
 /* Case study on Payments app */
+@import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
 @font-face { font-family: "Michelangelus"; src: url("fonts/Michelangelus-Regular.ttf"); font-weight: 400; }
 @font-face { font-family: "Michelangelus"; src: url("fonts/Michelangelus-Bold.ttf"); font-weight: 700 900; }
 @font-face { font-family: "Michelangelus"; src: url("fonts/Michelangelus-Italic.ttf"); font-style: italic; }
@@ -16,9 +17,9 @@
   --gC: #e4e2dc; --gC-ink: #171717;
   --gD: transparent; --gD-ink: #4f5055;
   --bar-trad: #a8a6a0;
-  --serif: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --sans: "Michelangelus", "Helvetica Neue", Helvetica, serif;
-  --mono: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --serif: "Albert Sans", "Helvetica Neue", Arial, sans-serif;
+  --sans: "Michelangelus", "Albert Sans", Helvetica, serif;
+  --mono: "Albert Sans", "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
 }
 
